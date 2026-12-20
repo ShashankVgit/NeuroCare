@@ -19,7 +19,7 @@ An assistive healthcare web application designed to support dementia and Alzheim
 11. [Installation Prerequisites](#installation-prerequisites)
 12. [Environment Variable Configuration](#environment-variable-configuration)
 13. [Database Setup Instructions](#database-setup-instructions)
-14. [Backend Setup and Execution](#backend-setup-and-execution)
+14. [Backend setup and Execution](#backend-setup-and-execution)
 15. [Frontend Access and Usage](#frontend-access-and-usage)
 16. [API Documentation](#api-documentation)
 17. [Screenshots](#screenshots)
