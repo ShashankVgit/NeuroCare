@@ -7,7 +7,7 @@ USE alzheimer_ai_db;
 -- =========================
 CREATE TABLE IF NOT EXISTS users (
   id INT AUTO_INCREMENT PRIMARY KEY,
-  name VARCHAR(50) NOT NULL,
+  name VARCHAR(50) ,
   email VARCHAR(100) NOT NULL UNIQUE,
   password VARCHAR(255) NOT NULL,
   role ENUM('patient','doctor','caregiver') NOT NULL DEFAULT 'patient',
