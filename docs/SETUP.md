@@ -23,7 +23,7 @@ cd neurocare-ai
 
 1. Open your MySQL client (MySQL Workbench, command line, or phpMyAdmin).
 
-2. Run the schema file to create the database and tables:
+2. Run the schema of the file to create the database and tables:
 
 ```bash
 mysql -u root -p < backend/database/schema.sql
