@@ -16,10 +16,11 @@
     "nodejs",
     "express",
     "mysql"
+    
   ],
   "author": "Amaresh Ganigera",
   "contributors": [
-    "V. Shashank"
+    "V.Shashank"
   ],
   "license": "ISC",
   "dependencies": {
