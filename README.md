@@ -16,7 +16,7 @@ An assistive healthcare web application designed to support dementia and Alzheim
 8. [Application Workflow](#application-workflow)
 9. [Database Overview](#database-overview)
 10. [Project Folder Structure](#project-folder-structure)
-11. [Installation Prerequisites](#installation-prerequisites)
+11. [Installation of the Prerequisites](#installation-prerequisites)
 12. [Environment Variable Configuration](#environment-variable-configuration)
 13. [Database Setup Instructions](#database-setup-instructions)
 14. [Backend Setup and Execution](#backend-setup-and-execution)
