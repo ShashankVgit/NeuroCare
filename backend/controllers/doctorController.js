@@ -14,7 +14,7 @@ exports.getOverview = (req, res) => {
 
   db.query(patientsSql, [doctorId], (err, patientResult) => {
     if (err) {
-      return res.status(500).json({ message: "Failed to fetch doctor overview", error: err.message });
+      return res.status(500).json({ message: "Failed to fetch the doctor overview", error: err.message });
     }
 
     db.query(appointmentsSql, [doctorId], (apptErr, appointmentResult) => {
