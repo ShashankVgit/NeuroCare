@@ -3,7 +3,7 @@
 // ==========================================
 
 console.log(
-    "NeuroCare AI Chatbot Activated"
+    "NeuroCare AI Chatbot Activated Instantaneously"
 );
 
 // ==========================================
