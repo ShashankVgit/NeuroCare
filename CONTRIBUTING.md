@@ -25,7 +25,7 @@ Please refer to the [Setup Guide](docs/SETUP.md) for detailed instructions on ru
 
 - Follow the existing code style and project structure.
 - Do not commit `.env` files, credentials, or sensitive information.
-- Test your changes with the backend running and a local MySQL database.
+- Test your changes with your backend running and a local MySQL database.
 - Write clear commit messages describing what changed and why.
 
 ## Reporting Bugs
