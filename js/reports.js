@@ -15,7 +15,7 @@ const reports =
     {
         patient: "Suresh",
         score: "61%",
-        status: "Needs Attention"
+        status: "Needs Attention for the activity"
     },
 
     {
