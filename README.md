@@ -23,7 +23,7 @@ An assistive healthcare web application designed to support dementia and Alzheim
 15. [Frontend Access and Usage](#frontend-access-and-usage)
 16. [API Documentation](#api-documentation)
 17. [Screenshots](#screenshots)
-18. [Security Considerations](#security-considerations)
+18. [Security considerations](#security-considerations)
 19. [Known Limitations](#known-limitations)
 20. [Future Enhancements](#future-enhancements)
 21. [Academic Project Disclaimer](#academic-project-disclaimer)
