@@ -5,7 +5,7 @@
 console.log("Analytics Loaded");
 
 // ============================================
-// Random Analytics Generator
+// Random Analytics 
 // ============================================
 
 function randomPercentage()
