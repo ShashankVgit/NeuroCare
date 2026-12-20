@@ -21,7 +21,7 @@ An assistive healthcare web application designed to support dementia and Alzheim
 13. [Database Setup Instructions](#database-setup-instructions)
 14. [Backend Setup and Execution](#backend-setup-and-execution)
 15. [Frontend Access and Usage](#frontend-access-and-usage)
-16. [API Documentation](#api-documentation)
+16. [API documentation](#api-documentation)
 17. [Screenshots](#screenshots)
 18. [Security Considerations](#security-considerations)
 19. [Known Limitations](#known-limitations)
